@@ -1,6 +1,6 @@
-# GanttStudio Local — Offline Build & Windows `.exe` Packaging Guide
+# GanttForge — Offline Build & Windows `.exe` Packaging Guide
 
-GanttStudio Local is built with **zero runtime network, CDN, font, or AI calls**. All fonts (`@fontsource/plus-jakarta-sans`, `@fontsource/ibm-plex-mono`), CSV parsing, vector SVG rendering, PDF (`jspdf`), and PPTX (`pptxgenjs`) generation compile directly into the local `dist/` bundle.
+GanttForge is built with **zero runtime network, CDN, font, or AI calls**. All fonts (`@fontsource/plus-jakarta-sans`, `@fontsource/ibm-plex-mono`), CSV parsing, vector SVG rendering, PDF (`jspdf`), and PPTX (`pptxgenjs`) generation compile directly into the local `dist/` bundle.
 
 ---
 
@@ -26,8 +26,8 @@ Because `vite.config.ts` uses `base: './'`, all compiled scripts, stylesheets, a
 ```bash
 npm install -D @tauri-apps/cli
 npx tauri init \
-  --app-name "GanttStudio Local" \
-  --window-title "GanttStudio Local" \
+  --app-name "GanttForge" \
+  --window-title "GanttForge" \
   --frontend-dist "../dist" \
   --dev-url "http://localhost:3000" \
   --before-dev-command "npm run dev" \
@@ -41,9 +41,9 @@ npx tauri build
 ```
 
 **Output artifacts:**
-- `src-tauri/target/release/ganttstudio-local.exe` (standalone binary)
-- `src-tauri/target/release/bundle/nsis/GanttStudio Local_0.1.0_x64-setup.exe` (NSIS Windows installer)
-- `src-tauri/target/release/bundle/msi/GanttStudio Local_0.1.0_x64_en-US.msi` (MSI corporate installer)
+- `src-tauri/target/release/ganttforge.exe` (standalone binary)
+- `src-tauri/target/release/bundle/nsis/GanttForge_0.1.0_x64-setup.exe` (NSIS Windows installer)
+- `src-tauri/target/release/bundle/msi/GanttForge_0.1.0_x64_en-US.msi` (MSI corporate installer)
 
 ---
 
@@ -63,7 +63,7 @@ npx tauri build
      const win = new BrowserWindow({
        width: 1440,
        height: 900,
-       title: 'GanttStudio Local',
+       title: 'GanttForge',
        autoHideMenuBar: true,
        webPreferences: {
          contextIsolation: true,
@@ -81,8 +81,8 @@ npx tauri build
 3. Add `"main": "electron/main.cjs"` and a `"build"` block to `package.json`:
    ```json
    "build": {
-     "appId": "local.ganttstudio.app",
-     "productName": "GanttStudio Local",
+     "appId": "local.ganttforge.app",
+     "productName": "GanttForge",
      "files": ["dist/**/*", "electron/**/*"],
      "win": {
        "target": ["nsis", "portable"]
@@ -96,5 +96,5 @@ npx tauri build
    ```
 
 **Output artifacts:**
-- `release/GanttStudio Local Setup 0.0.0.exe` (NSIS installer)
-- `release/GanttStudio Local 0.0.0.exe` (single-file portable `.exe`)
+- `release/GanttForge Setup 0.0.0.exe` (NSIS installer)
+- `release/GanttForge 0.0.0.exe` (single-file portable `.exe`)

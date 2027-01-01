@@ -369,7 +369,7 @@ export default function App() {
     const blob = new Blob([JSON.stringify(payload, null, 2)], {
       type: 'application/json;charset=utf-8',
     });
-    triggerBlobDownload(blob, 'ganttstudio-palettes.json');
+    triggerBlobDownload(blob, 'ganttforge-palettes.json');
   };
 
   const handleImportPalettesJson = (file: File) => {
@@ -400,7 +400,7 @@ export default function App() {
     const blob = new Blob([JSON.stringify(prefs, null, 2)], {
       type: 'application/json;charset=utf-8',
     });
-    triggerBlobDownload(blob, 'ganttstudio-view-config.json');
+    triggerBlobDownload(blob, 'ganttforge-view-config.json');
   };
 
   const handleImportConfigJson = (file: File) => {

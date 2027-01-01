@@ -181,7 +181,7 @@ export async function exportGanttPptx(options: PptxExportOptions): Promise<void>
   }
   pptx.layout = slideGeom.layoutName;
   pptx.title = options.chartTitle.trim() || t(options.locale, 'appTitle');
-  pptx.author = 'GanttStudio Local';
+  pptx.author = 'GanttForge';
 
   const tiles = options.pagination.tiles;
   for (const tile of tiles) {

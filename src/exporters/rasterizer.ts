@@ -21,7 +21,7 @@ export function sanitizeFilename(raw: string, fallback = 'gantt-schedule'): stri
 }
 
 export function buildExportFilename(baseTitle: string, ext: string): string {
-  const slug = sanitizeFilename(baseTitle, 'ganttstudio-local');
+  const slug = sanitizeFilename(baseTitle, 'ganttforge');
   const today = getSystemTodayIso();
   return `${slug}_${today}.${ext}`;
 }

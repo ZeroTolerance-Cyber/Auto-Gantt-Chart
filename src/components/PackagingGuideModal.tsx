@@ -65,10 +65,10 @@ npm run build
             </p>
             <pre className="p-3 rounded-md bg-slate-900 text-slate-100 font-mono text-[11px] overflow-x-auto">
 {`npm install -D @tauri-apps/cli
-npx tauri init --app-name "GanttStudio Local" --window-title "GanttStudio Local" --frontend-dist "../dist" --dev-url "http://localhost:3000"
+npx tauri init --app-name "GanttForge" --window-title "GanttForge" --frontend-dist "../dist" --dev-url "http://localhost:3000"
 npx tauri build
 # Output Windows installers (.exe / .msi):
-# src-tauri/target/release/bundle/nsis/GanttStudio Local_0.1.0_x64-setup.exe`}
+# src-tauri/target/release/bundle/nsis/GanttForge_0.1.0_x64-setup.exe`}
             </pre>
           </section>
 

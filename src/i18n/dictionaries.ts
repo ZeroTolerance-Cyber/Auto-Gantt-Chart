@@ -2,7 +2,7 @@ import type {Locale, TranslationDictionary, TranslationKey} from './types';
 
 export const DICTIONARIES: Record<Locale, TranslationDictionary> = {
   'pt-BR': {
-    appTitle: 'GanttStudio Local',
+    appTitle: 'GanttForge',
     uploadCsv: 'Carregar CSV',
     replaceCsv: 'Trocar CSV',
     loadSample: 'Exemplo',
@@ -225,7 +225,7 @@ export const DICTIONARIES: Record<Locale, TranslationDictionary> = {
     dropOverlaySubtitle: 'UTF-8 · delimitadores "," ou ";" · datas ISO YYYY-MM-DD',
   },
   en: {
-    appTitle: 'GanttStudio Local',
+    appTitle: 'GanttForge',
     uploadCsv: 'Upload CSV',
     replaceCsv: 'Replace CSV',
     loadSample: 'Sample',

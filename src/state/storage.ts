@@ -44,7 +44,8 @@ export interface PersistedPreferences {
   sidebarCollapsed: boolean;
 }
 
-const STORAGE_KEY = 'ganttstudio_local_prefs_v1';
+const STORAGE_KEY = 'ganttforge_prefs_v1';
+const LEGACY_STORAGE_KEY = 'ganttstudio_local_prefs_v1';
 
 export function getDefaultLayout(): LayoutConfig {
   return {
@@ -83,7 +84,9 @@ export function getDefaultPreferences(): PersistedPreferences {
 export function loadPreferences(): PersistedPreferences {
   const defaults = getDefaultPreferences();
   try {
-    const raw = window.localStorage.getItem(STORAGE_KEY);
+    const raw =
+      window.localStorage.getItem(STORAGE_KEY) ??
+      window.localStorage.getItem(LEGACY_STORAGE_KEY);
     if (!raw) return defaults;
     const parsed = JSON.parse(raw) as Partial<PersistedPreferences>;
     return mergePreferences(defaults, parsed);
