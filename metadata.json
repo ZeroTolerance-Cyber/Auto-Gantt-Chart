@@ -1,0 +1,6 @@
+{
+  "name": "GanttStudio Local",
+  "description": "Deterministic, offline-first CSV-to-Gantt chart studio with pt-BR/en localization, ISO YYYY-MM-DD validation, custom palettes, pagination overlays, and client-side PNG/SVG/PDF/PPTX exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
